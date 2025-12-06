@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "invoice-nlp-system",
+  "private_key_id": "a48c754e57d7b9169ec0c8c0b742dc764b6aabc4",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCzYcFTMcls5FMO\nkXrMV8ARnZevZZDLuI42VxWL/1RyqRxHy1S8S2RXxXf0GmjWSK7Mq+AcqHS0hzfb\nOY2SUCjOIRdF60PVJXobOMnEV4H+lnqX4XpXU36nf23w5NNzptccbhf3+4QA788u\nepA+fkh/kbj6dBG/SKtI3h1DTSxeJ7xDLvgxNiCpQ4DpjWuWOVACF9OKSIAvqbHX\nj/2gn3o8bf2yOONi1310BdaiOa9a7zavy2cpIAksYm0qmpZr6v8blX1eW+9Itjhs\nr2Uk6q3KtOBhT2fBT6GP8W2sCakaq2U16Lf/bZdpnkOOumW9sGGmCxODG1rSmey5\nD8GJbwxpAgMBAAECggEAJv6EnpevkDbQIVYZqisXKx0leLDs+YQskf57RhwimOxP\nJAI88NO4w+W+zjchfBd/vClOxhwOhqHwT/0iW+CGBk0mOIJMlByZ/ynonoBhV10R\n2EthI3OYkEPAvAGaP8VQdLMwDa3Ew8ldsd5d1d/w1Z5xZixuITVkWqpCFTvE/dBq\n7v+qlDj1zI+p8BokxN38vvxk+yD+Ru0Yc7I6TBs3+30ZMhfyOX6JUKgTEgHUDZiw\nAKdD1uaNBfuWa6tC3o5hMZ93usL8+RGQAylxnZiJFNFydKVXsyQ6nWb998ltdEs2\nxttQIgBAU3H+Pf5GHGe372IDtFxV8802WcrT4qFruwKBgQDqZJPccVJFrGI+/dvG\nYYYuND1rHNLe/7ozBBxSxAlwNpsDXNjqDRgswhnMTJ3c8N92HBTTiUTGQkKiPiiE\nl8TWOj9LdjNZvqPS83ePOa8tabMhmzfriZ95rZ4P8Megm+qmWTDvlV/yMjA2Pz78\nK1LL0zrXpIRt2PFgb3zGKMCREwKBgQDD6vnZq1wBxjMt/zUHxsJATroE0G9cKyPX\nnb0AF9lAd1EjHtOS63sknN95yaW9ayKnegoJCsIK9RxFvUXYsIU4z1sBIADXO/MX\npPJ++TyfErtfVkf/BojHyCIo0yQcI/7tWPljmcgriu14F+uu0DXG7ozLHT0nf7Tj\n40WFoBuYEwKBgQCjgqI7R7pS7FxlAQaNr37BQKQP0r2v3slvyVBQ1HyZER62C9Eu\nBRB2OLlycYg2lrnsVM6aesnFXHfLYn01cgJYR63b4IsV8g2qnTksatsvXOsfaH5s\nC0d6xIjdKeS4v8vDW7jtiVCzThuf3CL+GuLZWXNU92mCj7JiyaNLQSaEjQKBgBIj\nB5w5+9uCMKy6antc0BDJ+PiHHzgGGlxUkvGWQ5tvMEizCt0YBZ9fEmUg4MIHT/73\nEkTCBTKkfEiMfBHSTZLzxzX0c395Yki3EWflxNHpFwV9ZE7cmP79rQPggABG6Muq\nJ/QrgVdelhs/A6d8SO4wmUIYY9frP6C1InN7XfKXAoGAA1v97+1hIL2+svB7eCJO\nYl2P5VDiJOlMkLQnP9EY5EgY4fVZKpre7gmT89QwrCzuzsiamCDrh50O70aAku9m\njc1K01+oLrUkzESp19d9dViwysSwbJsftQvN+DC7H/YjmImnWtbf6Sh35OsGhO5F\nSYna6nHUly23opNOn+Q4DdE=\n-----END PRIVATE KEY-----\n",
+  "client_email": "docai-service-account@invoice-nlp-system.iam.gserviceaccount.com",
+  "client_id": "100964570872099818208",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/docai-service-account%40invoice-nlp-system.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
