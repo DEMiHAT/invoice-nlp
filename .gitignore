@@ -1,0 +1,29 @@
+# Node modules
+node_modules/
+npm-debug.log
+
+# Python stuff
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Environment / Secrets
+.env
+.env.*
+keys/
+*.json
+
+# VSCode
+.vscode/
+.settings/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Build outputs
+dist/
+build/
+.cache/
